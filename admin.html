@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>Product studio — NOCTURNE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css"><link rel="stylesheet" href="theme-refresh.css">
+</head>
+<body class="admin-page">
+  <div class="announcement">Product studio <span>✳</span> A private-feeling space, stored in this browser</div>
+  <header class="site-header admin-header"><a class="wordmark" href="index.html">N<span>·</span>OCTURNE</a><a class="back-link" href="index.html">← Back to storefront</a></header>
+  <main class="admin-main">
+    <div class="admin-title-row"><div><p class="eyebrow dark-eyebrow">Catalog / Product master</p><h1>Product studio.</h1><p class="admin-intro">Keep the collection in good shape. Changes you make here appear in the storefront for this browser.</p></div><span class="local-tag"><i></i> Browser-local catalog</span></div>
+    <div class="local-notice" role="note"><strong>This catalog is saved only on this browser.</strong> It has no login and is not shared with customers on other devices or browsers.</div>
+    <div class="admin-layout">
+      <section class="admin-form-panel" aria-labelledby="form-title">
+        <div class="form-heading"><div><p class="eyebrow dark-eyebrow">Product details</p><h2 id="form-title">Add a piece</h2></div><button type="button" class="text-button cancel-edit" hidden>Cancel edit</button></div>
+        <form id="product-form">
+          <input type="hidden" name="id">
+          <div class="form-grid">
+            <label class="wide-field">Product name<input name="name" required maxlength="80" placeholder="e.g. Quiet form shirt"></label>
+            <label>SKU<input name="sku" required maxlength="32" placeholder="NCT-XX-01"></label>
+            <label>Category<input name="category" required maxlength="32" list="category-options" placeholder="Essentials"><datalist id="category-options"><option>Essentials</option><option>Layers</option><option>Accessories</option></datalist></label>
+            <label>Price (USD)<input name="price" type="number" required min="0" step="0.01" placeholder="78.00"></label>
+            <label>Available stock<input name="stock" type="number" min="0" step="1" value="0"></label>
+            <label>Material<input name="material" maxlength="80" placeholder="Organic cotton"></label>
+            <label>Color<input name="color" maxlength="40" placeholder="Chalk"></label>
+            <label>Size range<input name="sizes" maxlength="50" placeholder="XS–XXL"></label>
+            <label class="wide-field">Description<textarea name="description" rows="3" maxlength="400" placeholder="What makes this piece worth keeping?"></textarea></label>
+            <label class="upload-field wide-field">Product image <span class="upload-hint">PNG, JPG or WebP · up to 8 MB</span><input id="image-file" name="imageFile" type="file" accept="image/png,image/jpeg,image/webp"><span class="file-picker">Choose image</span><img class="image-preview" alt="Selected product preview" hidden></label>
+            <label class="check-row wide-field"><input name="active" type="checkbox" checked><span>Available in the storefront</span></label>
+            <label class="check-row wide-field"><input name="featured" type="checkbox"><span>Feature in the 3D product story</span></label>
+          </div>
+          <p class="form-error" role="alert" hidden></p>
+          <button class="save-product" type="submit">Save product <span>＋</span></button>
+        </form>
+      </section>
+      <section class="admin-catalog-panel" aria-labelledby="catalog-title">
+        <div class="catalog-heading"><div><p class="eyebrow dark-eyebrow">Your assortment</p><h2 id="catalog-title">The product master</h2></div><span class="product-total">0 pieces</span></div>
+        <div class="admin-product-list" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="index.html">N<span>·</span>OCTURNE</a><span>Independent by nature. © 2025</span><div><a href="index.html">Storefront</a></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

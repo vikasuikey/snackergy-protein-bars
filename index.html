@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00897B">
+  <meta name="description" content="Snackergy — Healthy snacking finally feels tasty and guilt-free. Roasted makhana (lotus seeds) in delicious flavors. Calcium-rich, plant-based, diabetic-friendly.">
+  <title>Snackergy — Crunch that Fuels You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="carousel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Snackergy home">
+      <svg class="logo-icon" viewBox="0 0 32 32" aria-hidden="true" width="32" height="32">
+        <defs>
+          <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+            <stop stop-color="#00897B"/>
+            <stop offset="1" stop-color="#4DB6AC"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#logoGrad)" d="M16 2L4 8v16l12 6 12-6V8L16 2zm0 2.5L25.5 8 16 13.5 6.5 8 16 4.5z"/>
+        <circle cx="16" cy="16" r="4" fill="#fff" opacity="0.9"/>
+      </svg>
+      <span class="logo-text">Snackergy</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#shop">Shop</a>
+      <a href="#contact">Contact</a>
+      <a href="#more">More</a>
+    </nav>
+    <div class="header-actions">
+      <button class="bag-button" aria-label="Shopping bag, 0 items" onclick="openCart()">Bag <span class="bag-count">0</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Snackergy roasted makhana flavors on wooden surface"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> Freshly stocked</p>
+        <h1 id="hero-title">Crunch that<br>Fuels You</h1>
+        <p class="hero-description">Healthy snacking finally feels tasty and guilt-free. Roasted, not fried. Calcium-rich. Plant-based superfood.</p>
+        <div class="hero-ctas">
+          <a class="pill-button pill-primary" href="#shop">Shop makhana <span>→</span></a>
+          <a class="pill-button pill-secondary" href="#about">Our story <span>→</span></a>
+        </div>
+        <div class="hero-trust">
+          <span class="trust-item"><strong>Roasted</strong> not fried</span>
+          <span class="trust-divider"></span>
+          <span class="trust-item"><strong>Calcium</strong> rich</span>
+          <span class="trust-divider"></span>
+          <span class="trust-item"><strong>Diabetic</strong> friendly</span>
+        </div>
+      </div>
+      <div class="hero-caption"><span>01 / 04</span><span>Handpicked premium lotus seeds</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Brand highlights">
+      <div class="ticker-track" id="ticker-track"></div>
+    </section>
+
+    <section class="section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">Freshly stocked</p><h2>New<br>arrivals.</h2></div>
+      </div>
+      <div class="carousel-shell">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous products">←</button>
+        <div class="carousel-viewport" aria-label="Product collection">
+          <div class="product-grid" aria-live="polite" id="product-grid"></div>
+        </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Next products">→</button>
+      </div>
+    </section>
+
+    <section class="section-wrap blast-section" id="blast">
+      <div class="section-heading">
+        <div><p class="eyebrow">Blast off into crunch</p><h2>Flavor<br>explorers.</h2></div>
+      </div>
+      <div class="carousel-shell">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous flavor">←</button>
+        <div class="carousel-viewport" aria-label="Flavor collection">
+          <div class="product-grid" aria-live="polite" id="flavor-grid"></div>
+        </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Next flavor">→</button>
+      </div>
+    </section>
+
+    <section class="section-wrap bestseller-section" id="bestsellers">
+      <div class="section-heading">
+        <div><p class="eyebrow">Grab our best sellers</p><h2>Crowd<br>favorites.</h2></div>
+      </div>
+      <div class="carousel-shell">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous bestseller">←</button>
+        <div class="carousel-viewport" aria-label="Bestseller collection">
+          <div class="product-grid" aria-live="polite" id="bestseller-grid"></div>
+        </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Next bestseller">→</button>
+      </div>
+    </section>
+
+    <section class="section-wrap sale-section" id="sale">
+      <div class="section-heading">
+        <div><p class="eyebrow">On sale</p><h2>Smart<br>snacking.</h2></div>
+      </div>
+      <div class="carousel-shell">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous sale item">←</button>
+        <div class="carousel-viewport" aria-label="Sale collection">
+          <div class="product-grid" aria-live="polite" id="sale-grid"></div>
+        </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Next sale item">→</button>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="about">
+      <div class="section-heading">
+        <div><p class="eyebrow">Our promise</p><h2>Why<br>makhana?</h2></div>
+      </div>
+      <div class="features-grid" id="features-grid"></div>
+    </section>
+
+    <section class="testimonials-section section-wrap" id="testimonials">
+      <div class="section-heading">
+        <div><p class="eyebrow">Trusted by thousands</p><h2>Real people.<br>Real crunch.</h2></div>
+      </div>
+      <div class="reviews-carousel-shell">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous review">←</button>
+        <div class="reviews-carousel-viewport">
+          <div class="reviews-track" id="reviews-track"></div>
+        </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Next review">→</button>
+        <div class="reviews-dots" id="reviews-dots" role="tablist" aria-label="Review navigation"></div>
+      </div>
+    </section>
+
+    <section class="newsletter section-wrap">
+      <div class="newsletter-content">
+        <div class="newsletter-copy">
+          <p class="eyebrow">Join the crunch club</p>
+          <h2>Crunch in<br>your inbox.</h2>
+          <p>New flavors, exclusive offers, nutrition tips, and 10% off your first order. No spam, just good stuff.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="visually-hidden" for="email">Your email address</label>
+          <input id="email" type="email" placeholder="your@email.com" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <p class="newsletter-note">By subscribing you agree to our <a href="#">Privacy Policy</a>. Unsubscribe anytime.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="#top">
+          <svg class="logo-icon" viewBox="0 0 32 32" aria-hidden="true" width="32" height="32">
+            <defs>
+              <linearGradient id="logoGradFooter" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#00897B"/>
+                <stop offset="1" stop-color="#4DB6AC"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#logoGradFooter)" d="M16 2L4 8v16l12 6 12-6V8L16 2zm0 2.5L25.5 8 16 13.5 6.5 8 16 4.5z"/>
+            <circle cx="16" cy="16" r="4" fill="#fff" opacity="0.9"/>
+          </svg>
+          <span class="logo-text">Snackergy</span>
+        </a>
+        <p class="footer-tagline">Crunch that fuels you.</p>
+        <p class="footer-copyright">© 2025 Snackergy. Made with intention in India.</p>
+        <div class="footer-social" id="footer-social"></div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul id="footer-shop"></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul id="footer-company"></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul id="footer-support"></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul id="footer-connect"></ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="payment-icons" id="payment-icons"></div>
+      <p class="footer-legal">Secure payments via Razorpay · <a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-window">
+      <header class="cart-header">
+        <h2 id="cart-title">Your Bag</h2>
+        <button class="cart-close" type="button" aria-label="Close cart" onclick="closeCart()">×</button>
+      </header>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+        <div class="cart-total-row"><span>Shipping</span><strong id="cart-shipping">Calculated at checkout</strong></div>
+        <div class="cart-total-row final"><span>Total</span><strong id="cart-total">₹0</strong></div>
+        <p class="cart-note">Free shipping on orders over ₹999</p>
+      </div>
+      <button class="cart-checkout" id="cart-checkout" onclick="checkout()">Proceed to Checkout <span>→</span></button>
+      <button class="cart-continue" onclick="closeCart()">Continue Shopping</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="snackergy-data.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
